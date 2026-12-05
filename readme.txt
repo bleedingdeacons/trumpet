@@ -3,8 +3,8 @@ Contributors: thebleedingdeacons
 Tags: announcements, notifications, front-page, meetings
 Requires at least: 6.0
 Tested up to: 7.1.1
-Stable tag: 3.1.2
-Build date: 2026/12/05 22:00:24
+Stable tag: 3.2.0
+Build date: 2026/12/05 23:33:21
 Requires PHP: 8.6
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
