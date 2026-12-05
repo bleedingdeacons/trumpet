@@ -6,7 +6,7 @@
 ![PHPStan](https://img.shields.io/badge/dynamic/yaml?url=https%3A%2F%2Fraw.githubusercontent.com%2Fbleedingdeacons%2Ftrumpet%2Fmain%2Fphpstan.neon.dist&query=%24.parameters.level&label=PHPStan&prefix=level%20&color=brightgreen)
 ![PHPCS](https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fraw.githubusercontent.com%2Fbleedingdeacons%2Ftrumpet%2Fmain%2F.phpcs.xml.dist&query=%2Fruleset%2Frule%5B1%5D%2F%40ref&label=PHPCS&color=brightgreen)
 ![Version](https://img.shields.io/badge/version-3.1.2-blue)
-![PHP](https://img.shields.io/badge/php-8.1%2B-777bb4)
+![PHP](https://img.shields.io/badge/php-8.6%2B-777bb4)
 ![Licence](https://img.shields.io/badge/licence-MIT%20(Modified)-green)
 
 **Announcement management and front-page meeting display for the Unity intergroup suite.**
@@ -70,7 +70,7 @@ Trumpet initialises on the `unity/loaded` action hook, so Unity must be active b
 ## Requirements
 
 - **WordPress** 6.0+
-- **PHP** 8.1+
+- **PHP** 8.6+
 - **Unity** plugin — installed and activated
 - **TSML** (optional) — if using the `TsmlMeetingFactory` for meeting data
 
