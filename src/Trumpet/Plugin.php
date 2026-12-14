@@ -34,7 +34,7 @@ use function is_admin;
  */
 class Plugin
 {
-    use \Trumpet\Logger\HasLogger;
+    use \Unity\Logger\HasLogger;
 
     protected static function logChannel(): string
     {

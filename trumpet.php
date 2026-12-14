@@ -118,8 +118,8 @@ add_action('plugins_loaded', function () {
     }
 }, 20);
 
-// Register activation/deactivation hooks
-register_deactivation_hook(__FILE__, [ 'Trumpet\\Plugin', 'deactivate']);
+// Deactivation is registered by Trumpet\Plugin::init(), because it needs Unity's
+// container and the class cannot be loaded while Unity is off.
 register_uninstall_hook(__FILE__, 'trumpet_plugin_uninstall');
 
 /**
