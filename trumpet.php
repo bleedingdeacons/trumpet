@@ -76,8 +76,8 @@ add_action('unity/loaded', function ($unityContainer) {
 
         do_action('trumpet/loaded', $unityContainer);
     } catch (\Exception $e) {
-        function_exists('wp_log')
-            ? wp_log('trumpet')->error('Trumpet Plugin Initialization Error: ' . $e->getMessage(), ['exception' => $e->getMessage(), 'trace' => $e->getTraceAsString()])
+        class_exists(\Scribe\LoggerRegistry::class)
+            ? \Scribe\LoggerRegistry::channel('trumpet')->error('Trumpet Plugin Initialization Error: ' . $e->getMessage(), ['exception' => $e->getMessage(), 'trace' => $e->getTraceAsString()])
             : error_log('Trumpet Plugin Initialization Error: ' . $e->getMessage());
 
         if (is_admin()) {
@@ -92,8 +92,8 @@ add_action('unity/loaded', function ($unityContainer) {
 
         return;
     } catch (\Throwable $e) {
-        function_exists('wp_log')
-            ? wp_log('trumpet')->critical('Trumpet Plugin Fatal Error: ' . $e->getMessage(), ['exception' => $e->getMessage(), 'trace' => $e->getTraceAsString()])
+        class_exists(\Scribe\LoggerRegistry::class)
+            ? \Scribe\LoggerRegistry::channel('trumpet')->critical('Trumpet Plugin Fatal Error: ' . $e->getMessage(), ['exception' => $e->getMessage(), 'trace' => $e->getTraceAsString()])
             : error_log('Trumpet Plugin Fatal Error: ' . $e->getMessage());
 
         if (is_admin()) {
@@ -153,8 +153,8 @@ function trumpet_plugin_uninstall(): void
         // Clear any remaining caches
         wp_cache_flush();
     } catch (\Exception $e) {
-        function_exists('wp_log')
-            ? wp_log('trumpet')->error('Error during plugin uninstall: ' . $e->getMessage(), ['exception' => $e->getMessage(), 'trace' => $e->getTraceAsString()])
+        class_exists(\Scribe\LoggerRegistry::class)
+            ? \Scribe\LoggerRegistry::channel('trumpet')->error('Error during plugin uninstall: ' . $e->getMessage(), ['exception' => $e->getMessage(), 'trace' => $e->getTraceAsString()])
             : error_log('Error during plugin uninstall: ' . $e->getMessage());
     }
 }

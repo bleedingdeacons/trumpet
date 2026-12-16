@@ -12,10 +12,15 @@
         {
             "type": "vcs",
             "url": "https://github.com/bleedingdeacons/wp-mocks"
+        },
+        {
+            "type": "vcs",
+            "url": "https://github.com/bleedingdeacons/scribe"
         }
     ],
     "require": {
-        "php": ">=8.6"
+        "php": ">=8.6",
+        "bleedingdeacons/scribe": "^1.1"
     },
     "require-dev": {
         "bleedingdeacons/wp-mocks": "^3.0",
