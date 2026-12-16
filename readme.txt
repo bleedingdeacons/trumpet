@@ -5,7 +5,7 @@ Requires at least: 6.0
 Tested up to: 7.1.1
 Stable tag: 3.2.1
 Build date: 2026/12/16 00:50:39
-Requires PHP: 8.6
+Requires PHP: 8.5
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
 
@@ -127,7 +127,7 @@ All services are registered as lazy singletons in Unity's container.
 == Requirements ==
 
 * **WordPress** 6.0+
-* **PHP** 8.6+
+* **PHP** 8.5+
 * **Unity** plugin — installed and activated
 * **TSML** (optional) — if using the `TsmlMeetingFactory` for meeting data
 

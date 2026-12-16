@@ -5,7 +5,7 @@
  * Description: An announcement management plugin.
  * Version: 3.2.1
  * Requires at least: 6.0
- * Requires PHP: 8.6
+ * Requires PHP: 8.5
  * Requires Plugins: unity
  * GitHub Plugin URI: https://github.com/bleedingdeacons/trumpet
  * GitHub Branch: main
