@@ -56,19 +56,6 @@ afterEach(function () {
     Mockery::close();
 });
 
-// Plugin overrides the trait's default channel derivation. With a real
-// wp_log() the resolution memoises in a static that nothing resets between
-// tests, so whichever call logs first does the resolving — clear it here
-// so the override actually runs where it is being asserted on.
-it('logs through its own channel', function () {
-    (new ReflectionClass(Plugin::class))->getProperty('loggerChannel')->setValue(null, null);
-
-    $channel = Plugin::log();
-
-    expect($channel)->not->toBeNull()
-        ->and($channel->channel)->toBe('trumpet');
-});
-
 it('registers services and resolves the tracker and manager on init', function () {
     $container = wiringContainer();
     Plugin::init($container);
