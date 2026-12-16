@@ -3,7 +3,7 @@
 /**
  * Plugin Name: Trumpet
  * Description: An announcement management plugin.
- * Version: 3.2.1
+ * Version: 3.3.0
  * Requires at least: 6.0
  * Requires PHP: 8.5
  * Requires Plugins: unity
